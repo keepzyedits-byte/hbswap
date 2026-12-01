@@ -2,7 +2,7 @@ plugins {
     id 'fabric-loom' version "${loom_version}"
 }
 
-version = project.1
+version = project.mod_version
 group = project.maven_group
 
 base {
@@ -34,3 +34,18 @@ java {
     sourceCompatibility = JavaVersion.VERSION_21
     targetCompatibility = JavaVersion.VERSION_21
 }
+Click Commit changes, then Commit changes again.
+Also check gradle.properties
+
+Do the same thing for gradle.properties (pencil icon, Ctrl+A, Delete, paste), in case it was changed too:
+
+org.gradle.jvmargs=-Xmx2G
+org.gradle.parallel=true
+minecraft_version=1.21.11
+yarn_mappings=1.21.11+build.3
+loader_version=0.18.2
+loom_version=1.14-SNAPSHOT
+mod_version=1.0.0
+maven_group=com.example
+archives_base_name=hotbarswap
+fabric_version=0.139.4+1.21.11
