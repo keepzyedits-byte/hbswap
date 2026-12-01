@@ -34,10 +34,11 @@ java {
     sourceCompatibility = JavaVersion.VERSION_21
     targetCompatibility = JavaVersion.VERSION_21
 }
+Before you commit, scroll to the bottom of the text box. The last line should be a single } and nothing after it.
 Click Commit changes, then Commit changes again.
-Also check gradle.properties
+Check gradle.properties too
 
-Do the same thing for gradle.properties (pencil icon, Ctrl+A, Delete, paste), in case it was changed too:
+If you pasted into that file as well, it may have picked up stray text. Click gradle.properties and look at it. It should be exactly these 10 lines, with no English sentences:
 
 org.gradle.jvmargs=-Xmx2G
 org.gradle.parallel=true
