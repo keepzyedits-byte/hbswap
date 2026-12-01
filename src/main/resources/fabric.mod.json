@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "hotbarswap",
+  "version": "${version}",
+  "name": "Hotbar Swap",
+  "description": "Press a key to cycle your hotbar with your inventory rows, and save/load hotbar presets.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.hotbarswap.HotbarSwapClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
